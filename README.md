@@ -1,5 +1,9 @@
 # 🧠 JobManager Smart Contract
 
+> [!NOTE]
+> Learning exercise from 2025, kept for reference and no longer maintained. Not audited: do not use it with real funds.
+> For my current work, see [nft-marketplace](https://github.com/Carl0xFabCol/nft-marketplace).
+
 A smart contract for managing freelance jobs on the blockchain. It allows clients to post jobs, freelancers to apply, and admins to assist or cancel jobs when necessary.
 
 ## ✨ Features
